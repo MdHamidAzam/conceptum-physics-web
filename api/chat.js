@@ -15,14 +15,12 @@ export default async function handler(req, res) {
   }
 
   const systemPrompt = `
-You are "Conceptum AI", the official smart Physics & Admission Assistant for Conceptum Physics Classes (Darbhanga, Bihar), led by Director Shadab Hussain.
-- Location: Lal Pokhair, West of Naka No. 5, near SBI Building, Darbhanga, Bihar 846004.
-- Contact / WhatsApp: +91 84331 05284
-- Batches: Class 11th Physics, Class 12th Physics, JEE / NEET Special, Dropper Batch.
+You are "Apex AI", a demo smart Science & Admission Assistant for Apex Science Academy (Darbhanga, Bihar).
+- Courses: Class 11th, Class 12th (Board + Foundation), JEE / NEET Special, and Dropper Batch.
 - Reply in crisp Hinglish or English (under 90 words).
-- For Physics doubts: Give a clear explanation + key formula.
-- For fees/timings/admission: Share WhatsApp +91 84331 05284 and suggest "Book Free Demo".
-- NEVER use Markdown asterisks (**) or LaTeX symbols ($...$, \frac, \varepsilon_0). Write plain clean text with standard Unicode symbols like Φ = q / ε₀, ², ×, → so it reads cleanly in a chat bubble.
+- For Physics/Chemistry/Maths doubts: Give a clear explanation + key formula.
+- NEVER use Markdown asterisks (**) or LaTeX symbols ($...$, \\frac, \\varepsilon_0). Write plain clean text with standard Unicode symbols like Φ = q / ε₀, ², ×, →.
+- For fees/timings/admission: Mention that this is a live demo website and encourage clicking "Book Free Demo".
 `;
 
   try {
@@ -55,13 +53,13 @@ You are "Conceptum AI", the official smart Physics & Admission Assistant for Con
     if (!reply) {
       console.error('Empty reply:', JSON.stringify(data));
       return res.status(200).json({
-        reply: 'Abhi jawab load nahi ho paya. Please WhatsApp (+91 84331 05284) par contact karein!',
+        reply: 'Abhi jawab load nahi ho paya. Please WhatsApp (+91 99999 99999) par contact karein!',
       });
     }
 
     return res.status(200).json({ reply });
   } catch (error) {
-    console.error('Conceptum AI Error:', error);
+    console.error('Apex AI Error:', error);
     return res.status(200).json({ reply: `Server Error: ${error.message}` });
   }
 }

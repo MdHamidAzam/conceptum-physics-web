@@ -1,533 +1,961 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Conceptum Physics Classes | Premium Physics Coaching in Darbhanga</title>
-  <meta name="description" content="Master Class 11th, 12th, JEE & NEET Physics with Shadab Hussain at Conceptum Physics Classes, Lal Pokhair, Naka No. 5, Darbhanga, Bihar." />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Apex Science Academy (Demo) | Premium Physics Coaching in Darbhanga
+    </title>
+    <meta
+      name="description"
+      content="Master Class 11th, 12th, JEE & NEET Physics with Er. Arjun Verma at Apex Science Academy (Demo), Lal Pokhair, Naka No. 5, Darbhanga, Bihar."
+    />
 
-  <!-- Premium Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
-  <!-- Tailwind CSS & Font Awesome -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <!-- Tailwind CSS & Font Awesome -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
 
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'sans-serif'],
-            mono: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            obsidian: '#070B14',
-            surface: '#0E1525',
-            indigoGlow: '#4F46E5',
-            cyanGlow: '#06B6D4',
-            amberAccent: '#F59E0B',
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+              display: ["Plus Jakarta Sans", "sans-serif"],
+              mono: ["JetBrains Mono", "monospace"],
+            },
+            colors: {
+              obsidian: "#070B14",
+              surface: "#0E1525",
+              indigoGlow: "#4F46E5",
+              cyanGlow: "#06B6D4",
+              amberAccent: "#F59E0B",
+            },
           },
         },
-      },
-    };
-  </script>
+      };
+    </script>
 
-  <style>
-    body {
-      background-color: #070B14;
-      color: #E2E8F0;
-    }
-    .grid-bg {
-      background-image:
-        linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-      background-size: 40px 40px;
-    }
-    .glass {
-      background: rgba(14, 21, 37, 0.65);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-    .gradient-text {
-      background: linear-gradient(135deg, #FFFFFF 0%, #818CF8 50%, #22D3EE 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-  </style>
-</head>
-<body class="font-sans antialiased selection:bg-indigoGlow/40 selection:text-white">
-
-  <!-- Ambient Background Glows -->
-  <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
-    <div class="absolute top-[-10%] left-[-10%] w-[480px] h-[480px] rounded-full bg-indigoGlow/20 blur-[120px]"></div>
-    <div class="absolute top-[25%] right-[-10%] w-[420px] h-[420px] rounded-full bg-cyanGlow/15 blur-[120px]"></div>
-  </div>
-
-  <!-- Navbar -->
-  <header class="sticky top-0 z-40 glass border-b border-white/10">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigoGlow to-cyanGlow p-[1px] shadow-lg shadow-indigoGlow/20">
-          <div class="w-full h-full rounded-[11px] bg-obsidian flex items-center justify-center text-cyanGlow">
-            <svg class="w-5 h-5 group-hover:rotate-45 transition duration-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-              <circle cx="12" cy="12" r="2.2" fill="currentColor" />
-              <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(30 12 12)" />
-              <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-30 12 12)" />
-              <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(90 12 12)" />
-            </svg>
-          </div>
-        </div>
-        <div>
-          <span class="font-display font-bold text-base sm:text-lg text-white tracking-tight block leading-none">Conceptum Physics</span>
-          <span class="font-mono text-[10px] text-cyanGlow uppercase tracking-widest">Darbhanga • Bihar</span>
-        </div>
-      </a>
-
-      <nav class="hidden md:flex items-center gap-7 text-sm text-slate-300 font-medium">
-        <a href="#why" class="hover:text-white transition">Methodology</a>
-        <a href="#director" class="hover:text-white transition">Mentor</a>
-        <a href="#batches" class="hover:text-white transition">Batches</a>
-        <a href="#campus" class="hover:text-white transition">Campus</a>
-      </nav>
-
-      <a href="#contact" class="bg-gradient-to-r from-indigoGlow to-cyanGlow hover:opacity-90 text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg transition shadow-lg shadow-indigoGlow/25">
-        Book Free Demo
-      </a>
+    <style>
+      body {
+        background-color: #070b14;
+        color: #e2e8f0;
+      }
+      .grid-bg {
+        background-image:
+          linear-gradient(
+            to right,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          ),
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.03) 1px,
+            transparent 1px
+          );
+        background-size: 40px 40px;
+      }
+      .glass {
+        background: rgba(14, 21, 37, 0.65);
+        backdrop-filter: blur(14px);
+        -webkit-backdrop-filter: blur(14px);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+      }
+      .gradient-text {
+        background: linear-gradient(
+          135deg,
+          #ffffff 0%,
+          #818cf8 50%,
+          #22d3ee 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+    </style>
+  </head>
+  <body
+    class="font-sans antialiased selection:bg-indigoGlow/40 selection:text-white"
+  >
+    <!-- Ambient Background Glows -->
+    <div class="fixed inset-0 -z-10 overflow-hidden pointer-events-none">
+      <div
+        class="absolute top-[-10%] left-[-10%] w-[480px] h-[480px] rounded-full bg-indigoGlow/20 blur-[120px]"
+      ></div>
+      <div
+        class="absolute top-[25%] right-[-10%] w-[420px] h-[420px] rounded-full bg-cyanGlow/15 blur-[120px]"
+      ></div>
     </div>
-  </header>
 
-  <!-- Hero Section -->
-  <section class="relative grid-bg border-b border-white/5 overflow-hidden">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24 grid lg:grid-cols-12 gap-12 items-center">
-      <!-- Left Copy -->
-      <div class="lg:col-span-7">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-cyanGlow mb-6">
-          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-          ADMISSIONS OPEN • 2026–27 SESSION
-        </div>
-
-        <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] tracking-tight text-white mb-5">
-          Decode Physics with <span class="gradient-text">First-Principles Logic.</span>
-        </h1>
-
-        <p class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-xl mb-8">
-          Class 11th, 12th Board, JEE & NEET preparation mentored by <strong class="text-white">Shadab Hussain</strong> in Darbhanga. Zero rote learning—pure visualization, numerical mastery, and 24×7 AI doubt support.
-        </p>
-
-        <div class="flex flex-wrap gap-3 mb-10">
-          <a href="#contact" class="bg-white text-obsidian hover:bg-slate-200 font-semibold px-6 py-3 rounded-xl text-sm transition flex items-center gap-2 shadow-xl">
-            <i class="fa-solid fa-bolt text-indigoGlow"></i> Reserve Free Demo Seat
-          </a>
-          <a href="https://wa.me/918433105284?text=Hello%20Shadab%20Sir%2C%20mujhe%20Conceptum%20Physics%20Classes%20ke%20batches%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" class="glass hover:border-emerald-400/50 text-white font-medium px-6 py-3 rounded-xl text-sm transition flex items-center gap-2">
-            <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i> WhatsApp Office
-          </a>
-        </div>
-
-        <!-- Subtle Metrics Row -->
-        <div class="grid grid-cols-3 gap-4 max-w-md pt-6 border-t border-white/10">
-          <div>
-            <p class="font-display font-bold text-xl sm:text-2xl text-white">11th–12th</p>
-            <p class="text-[11px] text-slate-400">Board + Foundation</p>
-          </div>
-          <div>
-            <p class="font-display font-bold text-xl sm:text-2xl text-white">JEE / NEET</p>
-            <p class="text-[11px] text-slate-400">Concept + PYQ Drills</p>
-          </div>
-          <div>
-            <p class="font-display font-bold text-xl sm:text-2xl text-cyanGlow">24×7 AI</p>
-            <p class="text-[11px] text-slate-400">Instant Doubt Help</p>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Glassmorphic Director Card -->
-      <div class="lg:col-span-5 flex justify-center lg:justify-end">
-        <div class="relative w-full max-w-sm">
-          <div class="absolute -inset-1 bg-gradient-to-tr from-indigoGlow via-cyanGlow to-amberAccent rounded-3xl opacity-30 blur-lg"></div>
-          <div class="relative glass rounded-3xl p-4 shadow-2xl">
-            <div class="relative overflow-hidden rounded-2xl mb-4 bg-slate-900">
-              <img src="assets/director.png" alt="Shadab Hussain - Director, Conceptum Physics Classes" class="w-full h-80 object-cover object-top" />
-              <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-obsidian/90 to-transparent"></div>
-              <span class="absolute top-3 left-3 font-mono text-[10px] font-semibold bg-obsidian/80 backdrop-blur border border-white/15 text-amberAccent px-2.5 py-1 rounded-full">
-                F = ma • E = mc²
-              </span>
+    <!-- Navbar -->
+    <header class="sticky top-0 z-40 glass border-b border-white/10">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between"
+      >
+        <a href="#" class="flex items-center gap-3 group">
+          <div
+            class="w-10 h-10 rounded-xl bg-gradient-to-br from-indigoGlow to-cyanGlow p-[1px] shadow-lg shadow-indigoGlow/20"
+          >
+            <div
+              class="w-full h-full rounded-[11px] bg-obsidian flex items-center justify-center text-cyanGlow"
+            >
+              <svg
+                class="w-5 h-5 group-hover:rotate-45 transition duration-500"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <circle cx="12" cy="12" r="2.2" fill="currentColor" />
+                <ellipse
+                  cx="12"
+                  cy="12"
+                  rx="10"
+                  ry="4.2"
+                  transform="rotate(30 12 12)"
+                />
+                <ellipse
+                  cx="12"
+                  cy="12"
+                  rx="10"
+                  ry="4.2"
+                  transform="rotate(-30 12 12)"
+                />
+                <ellipse
+                  cx="12"
+                  cy="12"
+                  rx="10"
+                  ry="4.2"
+                  transform="rotate(90 12 12)"
+                />
+              </svg>
             </div>
-            <div class="flex items-center justify-between px-1">
-              <div>
-                <h2 class="font-display font-bold text-lg text-white leading-tight">Shadab Hussain</h2>
-                <p class="text-xs text-slate-400 mt-0.5">Founder & Lead Physics Mentor</p>
-              </div>
-              <div class="text-right">
-                <span class="inline-flex items-center gap-1 text-[11px] font-mono text-cyanGlow bg-cyanGlow/10 border border-cyanGlow/20 px-2.5 py-1 rounded-lg">
-                  <i class="fa-solid fa-location-dot text-[10px]"></i> Naka No. 5
+          </div>
+          <div>
+            <span
+              class="font-display font-bold text-base sm:text-lg text-white tracking-tight block leading-none"
+              >Apex Science</span
+            >
+            <span
+              class="font-mono text-[10px] text-cyanGlow uppercase tracking-widest"
+              >Darbhanga • Bihar</span
+            >
+          </div>
+        </a>
+
+        <nav
+          class="hidden md:flex items-center gap-7 text-sm text-slate-300 font-medium"
+        >
+          <a href="#why" class="hover:text-white transition">Methodology</a>
+          <a href="#director" class="hover:text-white transition">Mentor</a>
+          <a href="#batches" class="hover:text-white transition">Batches</a>
+          <a href="#campus" class="hover:text-white transition">Campus</a>
+        </nav>
+
+        <a
+          href="#contact"
+          class="bg-gradient-to-r from-indigoGlow to-cyanGlow hover:opacity-90 text-white font-semibold text-xs sm:text-sm px-4 py-2 rounded-lg transition shadow-lg shadow-indigoGlow/25"
+        >
+          Book Free Demo
+        </a>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative grid-bg border-b border-white/5 overflow-hidden">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-24 grid lg:grid-cols-12 gap-12 items-center"
+      >
+        <!-- Left Copy -->
+        <div class="lg:col-span-7">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-mono text-cyanGlow mb-6"
+          >
+            <span
+              class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"
+            ></span>
+            ADMISSIONS OPEN • 2026–27 SESSION
+          </div>
+
+          <h1
+            class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[56px] leading-[1.1] tracking-tight text-white mb-5"
+          >
+            Decode Physics with
+            <span class="gradient-text">First-Principles Logic.</span>
+          </h1>
+
+          <p
+            class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-xl mb-8"
+          >
+            Class 11th, 12th Board, JEE & NEET preparation mentored by
+            <strong class="text-white">Er. Arjun Verma</strong> in Darbhanga.
+            Zero rote learning—pure visualization, numerical mastery, and 24×7
+            AI doubt support.
+          </p>
+
+          <div class="flex flex-wrap gap-3 mb-10">
+            <a
+              href="#contact"
+              class="bg-white text-obsidian hover:bg-slate-200 font-semibold px-6 py-3 rounded-xl text-sm transition flex items-center gap-2 shadow-xl"
+            >
+              <i class="fa-solid fa-bolt text-indigoGlow"></i> Reserve Free Demo
+              Seat
+            </a>
+            <a
+              href="https://wa.me/919999999999?text=Hello%20Shadab%20Sir%2C%20mujhe%20Conceptum%20Physics%20Classes%20ke%20batches%20ke%20baare%20mein%20jaankari%20chahiye."
+              target="_blank"
+              class="glass hover:border-emerald-400/50 text-white font-medium px-6 py-3 rounded-xl text-sm transition flex items-center gap-2"
+            >
+              <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+              WhatsApp Office
+            </a>
+          </div>
+
+          <!-- Subtle Metrics Row -->
+          <div
+            class="grid grid-cols-3 gap-4 max-w-md pt-6 border-t border-white/10"
+          >
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-white">
+                11th–12th
+              </p>
+              <p class="text-[11px] text-slate-400">Board + Foundation</p>
+            </div>
+            <div>
+              <p class="font-display font-bold text-xl sm:text-2xl text-white">
+                JEE / NEET
+              </p>
+              <p class="text-[11px] text-slate-400">Concept + PYQ Drills</p>
+            </div>
+            <div>
+              <p
+                class="font-display font-bold text-xl sm:text-2xl text-cyanGlow"
+              >
+                24×7 AI
+              </p>
+              <p class="text-[11px] text-slate-400">Instant Doubt Help</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Glassmorphic Director Card -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end">
+          <div class="relative w-full max-w-sm">
+            <div
+              class="absolute -inset-1 bg-gradient-to-tr from-indigoGlow via-cyanGlow to-amberAccent rounded-3xl opacity-30 blur-lg"
+            ></div>
+            <div class="relative glass rounded-3xl p-4 shadow-2xl">
+              <div
+                class="relative overflow-hidden rounded-2xl mb-4 bg-slate-900"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80"
+                  alt="Er. Arjun Verma - Director, Apex Science Academy (Demo)"
+                  class="w-full h-80 object-cover object-top"
+                />
+                <div
+                  class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-obsidian/90 to-transparent"
+                ></div>
+                <span
+                  class="absolute top-3 left-3 font-mono text-[10px] font-semibold bg-obsidian/80 backdrop-blur border border-white/15 text-amberAccent px-2.5 py-1 rounded-full"
+                >
+                  F = ma • E = mc²
                 </span>
               </div>
+              <div class="flex items-center justify-between px-1">
+                <div>
+                  <h2
+                    class="font-display font-bold text-lg text-white leading-tight"
+                  >
+                    Er. Arjun Verma
+                  </h2>
+                  <p class="text-xs text-slate-400 mt-0.5">
+                    Founder & Lead Physics Mentor
+                  </p>
+                </div>
+                <div class="text-right">
+                  <span
+                    class="inline-flex items-center gap-1 text-[11px] font-mono text-cyanGlow bg-cyanGlow/10 border border-cyanGlow/20 px-2.5 py-1 rounded-lg"
+                  >
+                    <i class="fa-solid fa-location-dot text-[10px]"></i> Naka
+                    No. 5
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Bento Grid: Why Conceptum -->
-  <section id="why" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="max-w-xl mb-12">
-      <p class="font-mono text-xs text-cyanGlow uppercase tracking-widest mb-2">The Conceptum Advantage</p>
-      <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">Built for Students Who Want Clarity, Not Confusion.</h2>
-    </div>
-
-    <div class="grid md:grid-cols-3 gap-5">
-      <div class="md:col-span-2 glass rounded-2xl p-6 sm:p-8 hover:border-indigoGlow/40 transition group">
-        <div class="w-11 h-11 rounded-xl bg-indigoGlow/15 border border-indigoGlow/30 flex items-center justify-center text-indigo-400 mb-5 group-hover:scale-105 transition">
-          <i class="fa-solid fa-atom text-xl"></i>
-        </div>
-        <h3 class="font-display font-bold text-xl text-white mb-2">Visual Concept Building</h3>
-        <p class="text-slate-400 text-sm leading-relaxed max-w-xl">
-          Har chapter ko real-life examples, vector diagrams, aur intuition se samjhaya jata hai taaki derivations aur complex JEE/NEET problems easy lagein.
+    <!-- Bento Grid: Why Conceptum -->
+    <section id="why" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="max-w-xl mb-12">
+        <p
+          class="font-mono text-xs text-cyanGlow uppercase tracking-widest mb-2"
+        >
+          The Conceptum Advantage
         </p>
+        <h2
+          class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight"
+        >
+          Built for Students Who Want Clarity, Not Confusion.
+        </h2>
       </div>
 
-      <div class="glass rounded-2xl p-6 sm:p-8 hover:border-cyanGlow/40 transition">
-        <div class="w-11 h-11 rounded-xl bg-cyanGlow/15 border border-cyanGlow/30 flex items-center justify-center text-cyanGlow mb-5">
-          <i class="fa-solid fa-robot text-xl"></i>
-        </div>
-        <h3 class="font-display font-bold text-xl text-white mb-2">Conceptum AI Assistant</h3>
-        <p class="text-slate-400 text-sm leading-relaxed">
-          Raat ko padhte waqt formula bhool gaye? Website ke built-in AI assistant se turant Hinglish mein doubt solve karein.
-        </p>
-      </div>
-
-      <div class="glass rounded-2xl p-6 sm:p-8 hover:border-amberAccent/40 transition">
-        <div class="w-11 h-11 rounded-xl bg-amberAccent/15 border border-amberAccent/30 flex items-center justify-center text-amberAccent mb-5">
-          <i class="fa-solid fa-chart-line text-xl"></i>
-        </div>
-        <h3 class="font-display font-bold text-xl text-white mb-2">Weekly Test Series</h3>
-        <p class="text-slate-400 text-sm leading-relaxed">
-          Board subjective + JEE/NEET objective pattern par regular tests aur performance tracking.
-        </p>
-      </div>
-
-      <div class="md:col-span-2 glass rounded-2xl p-6 sm:p-8 hover:border-emerald-400/40 transition flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-        <div>
-          <span class="font-mono text-[11px] text-emerald-400 uppercase tracking-wider">Personal Mentorship</span>
-          <h3 class="font-display font-bold text-xl text-white mt-1 mb-2">Small Focused Batches in Darbhanga</h3>
-          <p class="text-slate-400 text-sm leading-relaxed max-w-md">
-            Har student par individual attention, direct doubt counter, aur dedicated revision sheets before exams.
+      <div class="grid md:grid-cols-3 gap-5">
+        <div
+          class="md:col-span-2 glass rounded-2xl p-6 sm:p-8 hover:border-indigoGlow/40 transition group"
+        >
+          <div
+            class="w-11 h-11 rounded-xl bg-indigoGlow/15 border border-indigoGlow/30 flex items-center justify-center text-indigo-400 mb-5 group-hover:scale-105 transition"
+          >
+            <i class="fa-solid fa-atom text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2">
+            Visual Concept Building
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed max-w-xl">
+            Har chapter ko real-life examples, vector diagrams, aur intuition se
+            samjhaya jata hai taaki derivations aur complex JEE/NEET problems
+            easy lagein.
           </p>
         </div>
-        <button onclick="toggleChat()" class="shrink-0 bg-white/10 hover:bg-white/15 border border-white/15 text-white text-sm font-medium px-5 py-3 rounded-xl transition flex items-center gap-2">
-          <i class="fa-solid fa-sparkles text-cyanGlow"></i> Try AI Doubt Solver
-        </button>
-      </div>
-    </div>
-  </section>
 
-  <!-- Director Message -->
-  <section id="director" class="py-12 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="glass rounded-3xl p-6 sm:p-10 grid md:grid-cols-12 gap-8 items-center border border-white/10">
-      <div class="md:col-span-4 flex justify-center">
-        <div class="relative">
-          <img src="assets/director.png" alt="Shadab Hussain" class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl object-cover object-top border border-white/15 shadow-2xl" />
-          <div class="absolute -bottom-3 -right-3 bg-obsidian border border-amberAccent/40 text-amberAccent font-mono text-[10px] font-semibold px-3 py-1.5 rounded-lg shadow-lg">
-            MENTOR NOTE
+        <div
+          class="glass rounded-2xl p-6 sm:p-8 hover:border-cyanGlow/40 transition"
+        >
+          <div
+            class="w-11 h-11 rounded-xl bg-cyanGlow/15 border border-cyanGlow/30 flex items-center justify-center text-cyanGlow mb-5"
+          >
+            <i class="fa-solid fa-robot text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2">
+            Apex AI Assistant
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Raat ko padhte waqt formula bhool gaye? Website ke built-in AI
+            assistant se turant Hinglish mein doubt solve karein.
+          </p>
+        </div>
+
+        <div
+          class="glass rounded-2xl p-6 sm:p-8 hover:border-amberAccent/40 transition"
+        >
+          <div
+            class="w-11 h-11 rounded-xl bg-amberAccent/15 border border-amberAccent/30 flex items-center justify-center text-amberAccent mb-5"
+          >
+            <i class="fa-solid fa-chart-line text-xl"></i>
+          </div>
+          <h3 class="font-display font-bold text-xl text-white mb-2">
+            Weekly Test Series
+          </h3>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            Board subjective + JEE/NEET objective pattern par regular tests aur
+            performance tracking.
+          </p>
+        </div>
+
+        <div
+          class="md:col-span-2 glass rounded-2xl p-6 sm:p-8 hover:border-emerald-400/40 transition flex flex-col sm:flex-row sm:items-center justify-between gap-6"
+        >
+          <div>
+            <span
+              class="font-mono text-[11px] text-emerald-400 uppercase tracking-wider"
+              >Personal Mentorship</span
+            >
+            <h3 class="font-display font-bold text-xl text-white mt-1 mb-2">
+              Small Focused Batches in Darbhanga
+            </h3>
+            <p class="text-slate-400 text-sm leading-relaxed max-w-md">
+              Har student par individual attention, direct doubt counter, aur
+              dedicated revision sheets before exams.
+            </p>
+          </div>
+          <button
+            onclick="toggleChat()"
+            class="shrink-0 bg-white/10 hover:bg-white/15 border border-white/15 text-white text-sm font-medium px-5 py-3 rounded-xl transition flex items-center gap-2"
+          >
+            <i class="fa-solid fa-sparkles text-cyanGlow"></i> Try AI Doubt
+            Solver
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Director Message -->
+    <section id="director" class="py-12 max-w-6xl mx-auto px-4 sm:px-6">
+      <div
+        class="glass rounded-3xl p-6 sm:p-10 grid md:grid-cols-12 gap-8 items-center border border-white/10"
+      >
+        <div class="md:col-span-4 flex justify-center">
+          <div class="relative">
+            <img
+              src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80"
+              alt="Er. Arjun Verma"
+              class="w-48 h-48 sm:w-56 sm:h-56 rounded-2xl object-cover object-top border border-white/15 shadow-2xl"
+            />
+            <div
+              class="absolute -bottom-3 -right-3 bg-obsidian border border-amberAccent/40 text-amberAccent font-mono text-[10px] font-semibold px-3 py-1.5 rounded-lg shadow-lg"
+            >
+              MENTOR NOTE
+            </div>
+          </div>
+        </div>
+        <div class="md:col-span-8">
+          <p
+            class="font-mono text-xs text-amberAccent uppercase tracking-widest mb-2"
+          >
+            From the Director's Desk
+          </p>
+          <h2
+            class="font-display font-bold text-2xl sm:text-3xl text-white mb-4"
+          >
+            "Physics ratne ki cheez nahi—mehsoos karne aur practice karne ka
+            subject hai."
+          </h2>
+          <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-5">
+            <strong>Apex Science Academy (Demo)</strong> mein hum students ke
+            andar se numericals ka darr khatam karte hain. Right approach, daily
+            practice sheets, aur discipline ke saath har student Board mein 90+
+            aur JEE/NEET mein strong score achieve kar sakta hai.
+          </p>
+          <p class="font-display font-bold text-white">— Er. Arjun Verma</p>
+          <p class="text-xs text-slate-400">
+            Director • Lal Pokhair, West of Naka No. 5, Darbhanga
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses & Batches -->
+    <section id="batches" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
+      <div
+        class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10"
+      >
+        <div>
+          <p
+            class="font-mono text-xs text-cyanGlow uppercase tracking-widest mb-2"
+          >
+            Academic Programs
+          </p>
+          <h2
+            class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight"
+          >
+            Choose Your Batch
+          </h2>
+          <p class="text-slate-400 text-sm mt-1">
+            Demo timings shown below — confirm exact slot at the office.
+          </p>
+        </div>
+
+        <!-- Filter Pills -->
+        <div class="flex flex-wrap gap-2">
+          <button
+            onclick="filterBatches('all', this)"
+            class="batch-btn bg-white text-obsidian px-4 py-2 rounded-lg text-xs font-semibold transition"
+          >
+            All
+          </button>
+          <button
+            onclick="filterBatches('11th', this)"
+            class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition"
+          >
+            Class 11th
+          </button>
+          <button
+            onclick="filterBatches('12th', this)"
+            class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition"
+          >
+            Class 12th
+          </button>
+          <button
+            onclick="filterBatches('jee-neet', this)"
+            class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition"
+          >
+            JEE / NEET
+          </button>
+          <button
+            onclick="filterBatches('dropper', this)"
+            class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition"
+          >
+            Dropper
+          </button>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div
+          class="batch-card glass rounded-2xl p-6 hover:border-indigoGlow/50 transition flex flex-col justify-between"
+          data-category="11th"
+        >
+          <div>
+            <span
+              class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-indigoGlow/20 text-indigo-300 border border-indigoGlow/30"
+              >Foundation</span
+            >
+            <h3 class="font-display font-bold text-xl text-white mt-4">
+              Class 11th
+            </h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Kinematics, NLM, Work-Energy, Rotation, Thermodynamics & Waves.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <p class="font-mono text-[11px] text-slate-300">
+              <i class="fa-regular fa-clock text-indigo-400 mr-1.5"></i>Mon–Sat
+              • 7:00 AM / 4:00 PM
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="batch-card glass rounded-2xl p-6 hover:border-amberAccent/50 transition flex flex-col justify-between"
+          data-category="12th"
+        >
+          <div>
+            <span
+              class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-amberAccent/15 text-amberAccent border border-amberAccent/30"
+              >Board Special</span
+            >
+            <h3 class="font-display font-bold text-xl text-white mt-4">
+              Class 12th
+            </h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Electrostatics, Current, Magnetism, Optics & Modern Physics
+              mastery.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <p class="font-mono text-[11px] text-slate-300">
+              <i class="fa-regular fa-clock text-amberAccent mr-1.5"></i>Mon–Sat
+              • 8:30 AM / 5:30 PM
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="batch-card glass rounded-2xl p-6 hover:border-cyanGlow/50 transition flex flex-col justify-between"
+          data-category="jee-neet"
+        >
+          <div>
+            <span
+              class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-cyanGlow/15 text-cyanGlow border border-cyanGlow/30"
+              >Competitive</span
+            >
+            <h3 class="font-display font-bold text-xl text-white mt-4">
+              JEE / NEET
+            </h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              High-level conceptual problems, PYQs, time-saving tricks & mock
+              tests.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <p class="font-mono text-[11px] text-slate-300">
+              <i class="fa-regular fa-clock text-cyanGlow mr-1.5"></i>Tue, Thu,
+              Sat • 3:00 PM
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="batch-card glass rounded-2xl p-6 hover:border-emerald-400/50 transition flex flex-col justify-between"
+          data-category="dropper"
+        >
+          <div>
+            <span
+              class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30"
+              >Target Batch</span
+            >
+            <h3 class="font-display font-bold text-xl text-white mt-4">
+              Dropper
+            </h3>
+            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+              Fast-track 11th + 12th revision with daily numerical problem
+              drills.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10">
+            <p class="font-mono text-[11px] text-slate-300">
+              <i class="fa-regular fa-clock text-emerald-400 mr-1.5"></i>Mon–Sat
+              • 10:00 AM
+            </p>
           </div>
         </div>
       </div>
-      <div class="md:col-span-8">
-        <p class="font-mono text-xs text-amberAccent uppercase tracking-widest mb-2">From the Director's Desk</p>
-        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mb-4">
-          "Physics ratne ki cheez nahi—mehsoos karne aur practice karne ka subject hai."
-        </h2>
-        <p class="text-slate-400 text-sm sm:text-base leading-relaxed mb-5">
-          <strong>Conceptum Physics Classes</strong> mein hum students ke andar se numericals ka darr khatam karte hain. Right approach, daily practice sheets, aur discipline ke saath har student Board mein 90+ aur JEE/NEET mein strong score achieve kar sakta hai.
+    </section>
+
+    <!-- Campus Preview Gallery -->
+    <section id="campus" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-10">
+        <p class="font-mono text-xs text-cyanGlow uppercase tracking-widest">
+          Environment
         </p>
-        <p class="font-display font-bold text-white">— Shadab Hussain</p>
-        <p class="text-xs text-slate-400">Director • Lal Pokhair, West of Naka No. 5, Darbhanga</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Courses & Batches -->
-  <section id="batches" class="py-20 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
-      <div>
-        <p class="font-mono text-xs text-cyanGlow uppercase tracking-widest mb-2">Academic Programs</p>
-        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white tracking-tight">Choose Your Batch</h2>
-        <p class="text-slate-400 text-sm mt-1">Demo timings shown below — confirm exact slot at the office.</p>
+        <h2 class="font-display font-bold text-3xl text-white mt-1">
+          Campus & Classroom Preview
+        </h2>
+        <p class="text-slate-500 text-xs mt-1">
+          Demo preview images — replace anytime with actual classroom & topper
+          photos in assets/
+        </p>
       </div>
 
-      <!-- Filter Pills -->
-      <div class="flex flex-wrap gap-2">
-        <button onclick="filterBatches('all', this)" class="batch-btn bg-white text-obsidian px-4 py-2 rounded-lg text-xs font-semibold transition">All</button>
-        <button onclick="filterBatches('11th', this)" class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition">Class 11th</button>
-        <button onclick="filterBatches('12th', this)" class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition">Class 12th</button>
-        <button onclick="filterBatches('jee-neet', this)" class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition">JEE / NEET</button>
-        <button onclick="filterBatches('dropper', this)" class="batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition">Dropper</button>
-      </div>
-    </div>
-
-    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-5">
-      <div class="batch-card glass rounded-2xl p-6 hover:border-indigoGlow/50 transition flex flex-col justify-between" data-category="11th">
-        <div>
-          <span class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-indigoGlow/20 text-indigo-300 border border-indigoGlow/30">Foundation</span>
-          <h3 class="font-display font-bold text-xl text-white mt-4">Class 11th</h3>
-          <p class="text-xs text-slate-400 mt-2 leading-relaxed">Kinematics, NLM, Work-Energy, Rotation, Thermodynamics & Waves.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="glass rounded-2xl overflow-hidden group">
+          <img
+            src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=600&q=80"
+            alt="Classroom"
+            class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500"
+          />
+          <p class="p-3.5 text-xs font-medium text-slate-300">
+            Modern Interactive Classroom
+          </p>
         </div>
-        <div class="mt-6 pt-4 border-t border-white/10">
-          <p class="font-mono text-[11px] text-slate-300"><i class="fa-regular fa-clock text-indigo-400 mr-1.5"></i>Mon–Sat • 7:00 AM / 4:00 PM</p>
+        <div class="glass rounded-2xl overflow-hidden group">
+          <img
+            src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80"
+            alt="Concept Lecture"
+            class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500"
+          />
+          <p class="p-3.5 text-xs font-medium text-slate-300">
+            Visual Concept Sessions
+          </p>
         </div>
-      </div>
-
-      <div class="batch-card glass rounded-2xl p-6 hover:border-amberAccent/50 transition flex flex-col justify-between" data-category="12th">
-        <div>
-          <span class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-amberAccent/15 text-amberAccent border border-amberAccent/30">Board Special</span>
-          <h3 class="font-display font-bold text-xl text-white mt-4">Class 12th</h3>
-          <p class="text-xs text-slate-400 mt-2 leading-relaxed">Electrostatics, Current, Magnetism, Optics & Modern Physics mastery.</p>
+        <div class="glass rounded-2xl overflow-hidden group">
+          <img
+            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80"
+            alt="Doubt Counter"
+            class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500"
+          />
+          <p class="p-3.5 text-xs font-medium text-slate-300">
+            Peer & Doubt Discussion
+          </p>
         </div>
-        <div class="mt-6 pt-4 border-t border-white/10">
-          <p class="font-mono text-[11px] text-slate-300"><i class="fa-regular fa-clock text-amberAccent mr-1.5"></i>Mon–Sat • 8:30 AM / 5:30 PM</p>
-        </div>
-      </div>
-
-      <div class="batch-card glass rounded-2xl p-6 hover:border-cyanGlow/50 transition flex flex-col justify-between" data-category="jee-neet">
-        <div>
-          <span class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-cyanGlow/15 text-cyanGlow border border-cyanGlow/30">Competitive</span>
-          <h3 class="font-display font-bold text-xl text-white mt-4">JEE / NEET</h3>
-          <p class="text-xs text-slate-400 mt-2 leading-relaxed">High-level conceptual problems, PYQs, time-saving tricks & mock tests.</p>
-        </div>
-        <div class="mt-6 pt-4 border-t border-white/10">
-          <p class="font-mono text-[11px] text-slate-300"><i class="fa-regular fa-clock text-cyanGlow mr-1.5"></i>Tue, Thu, Sat • 3:00 PM</p>
+        <div class="glass rounded-2xl overflow-hidden group">
+          <img
+            src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80"
+            alt="Test Series"
+            class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500"
+          />
+          <p class="p-3.5 text-xs font-medium text-slate-300">
+            Weekly Objective & Board Tests
+          </p>
         </div>
       </div>
+    </section>
 
-      <div class="batch-card glass rounded-2xl p-6 hover:border-emerald-400/50 transition flex flex-col justify-between" data-category="dropper">
-        <div>
-          <span class="font-mono text-[10px] uppercase tracking-wider px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">Target Batch</span>
-          <h3 class="font-display font-bold text-xl text-white mt-4">Dropper</h3>
-          <p class="text-xs text-slate-400 mt-2 leading-relaxed">Fast-track 11th + 12th revision with daily numerical problem drills.</p>
-        </div>
-        <div class="mt-6 pt-4 border-t border-white/10">
-          <p class="font-mono text-[11px] text-slate-300"><i class="fa-regular fa-clock text-emerald-400 mr-1.5"></i>Mon–Sat • 10:00 AM</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- Contact & WhatsApp Booking -->
+    <section id="contact" class="py-20 border-t border-white/5">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-start"
+      >
+        <div class="lg:col-span-6">
+          <p
+            class="font-mono text-xs text-cyanGlow uppercase tracking-widest mb-2"
+          >
+            Visit Campus
+          </p>
+          <h2
+            class="font-display font-bold text-3xl sm:text-4xl text-white mb-6"
+          >
+            Start Your Physics Journey Today.
+          </h2>
 
-  <!-- Campus Preview Gallery -->
-  <section id="campus" class="py-16 max-w-6xl mx-auto px-4 sm:px-6">
-    <div class="text-center mb-10">
-      <p class="font-mono text-xs text-cyanGlow uppercase tracking-widest">Environment</p>
-      <h2 class="font-display font-bold text-3xl text-white mt-1">Campus & Classroom Preview</h2>
-      <p class="text-slate-500 text-xs mt-1">Demo preview images — replace anytime with actual classroom & topper photos in assets/</p>
-    </div>
-
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-      <div class="glass rounded-2xl overflow-hidden group">
-        <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=600&q=80" alt="Classroom" class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500" />
-        <p class="p-3.5 text-xs font-medium text-slate-300">Modern Interactive Classroom</p>
-      </div>
-      <div class="glass rounded-2xl overflow-hidden group">
-        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="Concept Lecture" class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500" />
-        <p class="p-3.5 text-xs font-medium text-slate-300">Visual Concept Sessions</p>
-      </div>
-      <div class="glass rounded-2xl overflow-hidden group">
-        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=600&q=80" alt="Doubt Counter" class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500" />
-        <p class="p-3.5 text-xs font-medium text-slate-300">Peer & Doubt Discussion</p>
-      </div>
-      <div class="glass rounded-2xl overflow-hidden group">
-        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=600&q=80" alt="Test Series" class="w-full h-44 object-cover opacity-85 group-hover:opacity-100 group-hover:scale-105 transition duration-500" />
-        <p class="p-3.5 text-xs font-medium text-slate-300">Weekly Objective & Board Tests</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact & WhatsApp Booking -->
-  <section id="contact" class="py-20 border-t border-white/5">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 grid lg:grid-cols-12 gap-10 items-start">
-      <div class="lg:col-span-6">
-        <p class="font-mono text-xs text-cyanGlow uppercase tracking-widest mb-2">Visit Campus</p>
-        <h2 class="font-display font-bold text-3xl sm:text-4xl text-white mb-6">Start Your Physics Journey Today.</h2>
-
-        <div class="space-y-4">
-          <div class="glass rounded-2xl p-4 flex items-start gap-4">
-            <div class="w-10 h-10 rounded-xl bg-indigoGlow/15 text-indigo-400 flex items-center justify-center shrink-0">
-              <i class="fa-solid fa-location-dot"></i>
-            </div>
-            <div>
-              <p class="text-sm font-semibold text-white">Exact Address</p>
-              <p class="text-xs text-slate-400 mt-0.5 leading-relaxed">Lal Pokhair, West of Naka No. 5, near SBI Building, Darbhanga, Bihar 846004</p>
-            </div>
-          </div>
-
-          <div class="glass rounded-2xl p-4 flex items-start gap-4">
-            <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0">
-              <i class="fa-solid fa-phone"></i>
-            </div>
-            <div>
-              <p class="text-sm font-semibold text-white">Phone / WhatsApp</p>
-              <a href="tel:+918433105284" class="text-xs text-slate-300 hover:text-cyanGlow transition">+91 84331 05284</a>
-            </div>
-          </div>
-
-          <a href="https://maps.app.goo.gl/S8vaXP7z5dYZ4ssn6" target="_blank" class="glass hover:border-cyanGlow/40 rounded-2xl p-4 flex items-center justify-between gap-4 transition group">
-            <div class="flex items-center gap-4">
-              <div class="w-10 h-10 rounded-xl bg-cyanGlow/15 text-cyanGlow flex items-center justify-center shrink-0">
-                <i class="fa-solid fa-map-location-dot"></i>
+          <div class="space-y-4">
+            <div class="glass rounded-2xl p-4 flex items-start gap-4">
+              <div
+                class="w-10 h-10 rounded-xl bg-indigoGlow/15 text-indigo-400 flex items-center justify-center shrink-0"
+              >
+                <i class="fa-solid fa-location-dot"></i>
               </div>
               <div>
-                <p class="text-sm font-semibold text-white">Google Maps Directions</p>
-                <p class="text-xs text-slate-400">Open live navigation to Lal Pokhair</p>
+                <p class="text-sm font-semibold text-white">Exact Address</p>
+                <p class="text-xs text-slate-400 mt-0.5 leading-relaxed">
+                  Lal Pokhair, West of Naka No. 5, near SBI Building, Darbhanga,
+                  Bihar 846004
+                </p>
               </div>
             </div>
-            <i class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-cyanGlow transition"></i>
-          </a>
-        </div>
-      </div>
 
-      <!-- Glass Form -->
-      <div class="lg:col-span-6">
-        <div class="glass rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl">
-          <h3 class="font-display font-bold text-2xl text-white mb-1">Book Free Demo Class</h3>
-          <p class="text-xs text-slate-400 mb-6">Submit karne par details seedha Shadab Sir ke WhatsApp par chali jayengi.</p>
-
-          <form id="inquiryForm" class="space-y-4">
-            <div>
-              <label class="block text-xs font-medium text-slate-300 mb-1.5">Student Name</label>
-              <input type="text" id="studentName" required placeholder="Enter full name" class="w-full bg-obsidian/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanGlow transition" />
+            <div class="glass rounded-2xl p-4 flex items-start gap-4">
+              <div
+                class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0"
+              >
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-white">Phone / WhatsApp</p>
+                <a
+                  href="tel:+919999999999"
+                  class="text-xs text-slate-300 hover:text-cyanGlow transition"
+                  >+91 99999 99999</a
+                >
+              </div>
             </div>
-            <div>
-              <label class="block text-xs font-medium text-slate-300 mb-1.5">Mobile Number</label>
-              <input type="tel" id="studentPhone" required pattern="[0-9]{10}" placeholder="10-digit WhatsApp number" class="w-full bg-obsidian/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanGlow transition" />
-            </div>
-            <div>
-              <label class="block text-xs font-medium text-slate-300 mb-1.5">Select Target Batch</label>
-              <select id="studentBatch" class="w-full bg-obsidian/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-cyanGlow transition">
-                <option class="bg-obsidian">Class 11th Physics</option>
-                <option class="bg-obsidian">Class 12th Physics</option>
-                <option class="bg-obsidian">JEE / NEET Special</option>
-                <option class="bg-obsidian">Dropper / Target Batch</option>
-              </select>
-            </div>
-            <button type="submit" class="w-full bg-gradient-to-r from-emerald-500 to-teal-500 hover:opacity-95 text-white font-semibold py-3.5 rounded-xl text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20">
-              <i class="fa-brands fa-whatsapp text-lg"></i> Send Demo Request on WhatsApp
-            </button>
-          </form>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="border-t border-white/5 py-8 text-center px-4">
-    <p class="text-xs text-slate-500">© 2026 Conceptum Physics Classes, Darbhanga. Mentored by Shadab Hussain.</p>
-  </footer>
-
-  <!-- Floating AI Chatbot -->
-  <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
-    <div id="chatWindow" class="hidden w-[330px] sm:w-[375px] h-[470px] glass rounded-2xl shadow-2xl border border-white/15 flex flex-col overflow-hidden mb-3">
-      <div class="bg-obsidian/90 border-b border-white/10 px-4 py-3 flex items-center justify-between">
-        <div class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-full bg-gradient-to-br from-indigoGlow to-cyanGlow flex items-center justify-center text-white shadow">
-            <i class="fa-solid fa-sparkles text-xs"></i>
-          </div>
-          <div>
-            <p class="font-display font-bold text-sm text-white leading-none">Conceptum AI</p>
-            <p class="text-[10px] text-emerald-400 font-mono mt-0.5">ONLINE • PHYSICS ASSISTANT</p>
+            <a
+              href="#contact"
+              target="_blank"
+              class="glass hover:border-cyanGlow/40 rounded-2xl p-4 flex items-center justify-between gap-4 transition group"
+            >
+              <div class="flex items-center gap-4">
+                <div
+                  class="w-10 h-10 rounded-xl bg-cyanGlow/15 text-cyanGlow flex items-center justify-center shrink-0"
+                >
+                  <i class="fa-solid fa-map-location-dot"></i>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-white">
+                    Google Maps Directions
+                  </p>
+                  <p class="text-xs text-slate-400">
+                    Open live navigation to Lal Pokhair
+                  </p>
+                </div>
+              </div>
+              <i
+                class="fa-solid fa-arrow-up-right-from-square text-xs text-slate-400 group-hover:text-cyanGlow transition"
+              ></i>
+            </a>
           </div>
         </div>
-        <button onclick="toggleChat()" class="text-slate-400 hover:text-white transition"><i class="fa-solid fa-xmark text-lg"></i></button>
-      </div>
 
-      <div id="chatMessages" class="flex-1 p-3.5 overflow-y-auto space-y-3 bg-obsidian/50 text-xs sm:text-sm">
-        <div class="bg-surface border border-white/10 rounded-2xl rounded-tl-none p-3 text-slate-200 max-w-[88%] leading-relaxed">
-          Namaste! Main <strong class="text-cyanGlow">Conceptum AI</strong> hoon. Koi bhi Physics doubt poochhein ya batches/admission ki jaankari lein.
+        <!-- Glass Form -->
+        <div class="lg:col-span-6">
+          <div
+            class="glass rounded-3xl p-6 sm:p-8 border border-white/10 shadow-2xl"
+          >
+            <h3 class="font-display font-bold text-2xl text-white mb-1">
+              Book Free Demo Class
+            </h3>
+            <p class="text-xs text-slate-400 mb-6">
+              Submit karne par details seedha Sir ke WhatsApp par chali
+              jayengi.
+            </p>
+
+            <form id="inquiryForm" class="space-y-4">
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5"
+                  >Student Name</label
+                >
+                <input
+                  type="text"
+                  id="studentName"
+                  required
+                  placeholder="Enter full name"
+                  class="w-full bg-obsidian/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanGlow transition"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5"
+                  >Mobile Number</label
+                >
+                <input
+                  type="tel"
+                  id="studentPhone"
+                  required
+                  pattern="[0-9]{10}"
+                  placeholder="10-digit WhatsApp number"
+                  class="w-full bg-obsidian/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanGlow transition"
+                />
+              </div>
+              <div>
+                <label class="block text-xs font-medium text-slate-300 mb-1.5"
+                  >Select Target Batch</label
+                >
+                <select
+                  id="studentBatch"
+                  class="w-full bg-obsidian/80 border border-white/10 rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:border-cyanGlow transition"
+                >
+                  <option class="bg-obsidian">Class 11th Physics</option>
+                  <option class="bg-obsidian">Class 12th Physics</option>
+                  <option class="bg-obsidian">JEE / NEET Special</option>
+                  <option class="bg-obsidian">Dropper / Target Batch</option>
+                </select>
+              </div>
+              <button
+                type="submit"
+                class="w-full bg-gradient-to-r from-emerald-500 to-teal-500 hover:opacity-95 text-white font-semibold py-3.5 rounded-xl text-sm transition flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20"
+              >
+                <i class="fa-brands fa-whatsapp text-lg"></i> Send Demo Request
+                on WhatsApp
+              </button>
+            </form>
+          </div>
         </div>
       </div>
+    </section>
 
-      <form id="chatForm" class="p-2.5 bg-obsidian/90 border-t border-white/10 flex gap-2">
-        <input id="chatInput" type="text" required placeholder="Ask a Physics doubt..." class="flex-1 bg-surface border border-white/10 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanGlow" />
-        <button type="submit" class="bg-gradient-to-r from-indigoGlow to-cyanGlow text-white px-3.5 rounded-xl hover:opacity-90 transition">
-          <i class="fa-solid fa-paper-plane text-xs"></i>
-        </button>
-      </form>
+    <!-- Footer -->
+    <footer class="border-t border-white/5 py-8 text-center px-4">
+      <p class="text-xs text-slate-500">
+        © 2026 Apex Science Academy (Demo), Darbhanga. Mentored by Er. Arjun Verma.
+      </p>
+    </footer>
+
+    <!-- Floating AI Chatbot -->
+    <div class="fixed bottom-5 right-5 z-50 flex flex-col items-end">
+      <div
+        id="chatWindow"
+        class="hidden w-[330px] sm:w-[375px] h-[470px] glass rounded-2xl shadow-2xl border border-white/15 flex flex-col overflow-hidden mb-3"
+      >
+        <div
+          class="bg-obsidian/90 border-b border-white/10 px-4 py-3 flex items-center justify-between"
+        >
+          <div class="flex items-center gap-2.5">
+            <div
+              class="w-8 h-8 rounded-full bg-gradient-to-br from-indigoGlow to-cyanGlow flex items-center justify-center text-white shadow"
+            >
+              <i class="fa-solid fa-sparkles text-xs"></i>
+            </div>
+            <div>
+              <p class="font-display font-bold text-sm text-white leading-none">
+                Apex AI
+              </p>
+              <p class="text-[10px] text-emerald-400 font-mono mt-0.5">
+                ONLINE • PHYSICS ASSISTANT
+              </p>
+            </div>
+          </div>
+          <button
+            onclick="toggleChat()"
+            class="text-slate-400 hover:text-white transition"
+          >
+            <i class="fa-solid fa-xmark text-lg"></i>
+          </button>
+        </div>
+
+        <div
+          id="chatMessages"
+          class="flex-1 p-3.5 overflow-y-auto space-y-3 bg-obsidian/50 text-xs sm:text-sm"
+        >
+          <div
+            class="bg-surface border border-white/10 rounded-2xl rounded-tl-none p-3 text-slate-200 max-w-[88%] leading-relaxed"
+          >
+            Namaste! Main
+            <strong class="text-cyanGlow">Apex AI</strong> hoon. Koi bhi
+            Physics doubt poochhein ya batches/admission ki jaankari lein.
+          </div>
+        </div>
+
+        <form
+          id="chatForm"
+          class="p-2.5 bg-obsidian/90 border-t border-white/10 flex gap-2"
+        >
+          <input
+            id="chatInput"
+            type="text"
+            required
+            placeholder="Ask a Physics doubt..."
+            class="flex-1 bg-surface border border-white/10 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyanGlow"
+          />
+          <button
+            type="submit"
+            class="bg-gradient-to-r from-indigoGlow to-cyanGlow text-white px-3.5 rounded-xl hover:opacity-90 transition"
+          >
+            <i class="fa-solid fa-paper-plane text-xs"></i>
+          </button>
+        </form>
+      </div>
+
+      <button
+        onclick="toggleChat()"
+        class="bg-gradient-to-r from-indigoGlow to-cyanGlow hover:opacity-95 text-white shadow-xl shadow-indigoGlow/30 rounded-full px-5 py-3 flex items-center gap-2 font-semibold text-xs sm:text-sm transition"
+      >
+        <i class="fa-solid fa-sparkles"></i> Ask Apex AI
+      </button>
     </div>
 
-    <button onclick="toggleChat()" class="bg-gradient-to-r from-indigoGlow to-cyanGlow hover:opacity-95 text-white shadow-xl shadow-indigoGlow/30 rounded-full px-5 py-3 flex items-center gap-2 font-semibold text-xs sm:text-sm transition">
-      <i class="fa-solid fa-sparkles"></i> Ask Conceptum AI
-    </button>
-  </div>
-
-  <!-- Scripts -->
-  <script>
-    // Batch Filter
-    function filterBatches(category, btn) {
-      document.querySelectorAll('.batch-btn').forEach(b => {
-        b.className = 'batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition';
-      });
-      btn.className = 'batch-btn bg-white text-obsidian px-4 py-2 rounded-lg text-xs font-semibold transition';
-
-      document.querySelectorAll('.batch-card').forEach(card => {
-        card.style.display = (category === 'all' || card.dataset.category === category) ? 'flex' : 'none';
-      });
-    }
-
-    // WhatsApp Form
-    document.getElementById('inquiryForm').addEventListener('submit', function (e) {
-      e.preventDefault();
-      const name = document.getElementById('studentName').value.trim();
-      const phone = document.getElementById('studentPhone').value.trim();
-      const batch = document.getElementById('studentBatch').value;
-      const msg = `Hello Shadab Sir, mera naam ${name} hai (${phone}). Mujhe Conceptum Physics Classes ke ${batch} ke demo class aur admission ke baare mein jaankari chahiye.`;
-      window.open(`https://wa.me/918433105284?text=${encodeURIComponent(msg)}`, '_blank');
-    });
-
-    // AI Chatbot Toggle & Fetch
-    function toggleChat() {
-      document.getElementById('chatWindow').classList.toggle('hidden');
-    }
-
-    const chatForm = document.getElementById('chatForm');
-    const chatInput = document.getElementById('chatInput');
-    const chatMessages = document.getElementById('chatMessages');
-
-    function appendMessage(text, isUser = false) {
-      const div = document.createElement('div');
-      div.className = isUser
-        ? 'ml-auto bg-indigoGlow text-white rounded-2xl rounded-tr-none p-3 max-w-[85%] leading-relaxed'
-        : 'bg-surface border border-white/10 rounded-2xl rounded-tl-none p-3 text-slate-200 max-w-[88%] whitespace-pre-line leading-relaxed';
-      div.textContent = text;
-      chatMessages.appendChild(div);
-      chatMessages.scrollTop = chatMessages.scrollHeight;
-      return div;
-    }
-
-    chatForm.addEventListener('submit', async function (e) {
-      e.preventDefault();
-      const message = chatInput.value.trim();
-      if (!message) return;
-
-      appendMessage(message, true);
-      chatInput.value = '';
-      const loadingBubble = appendMessage('Thinking...', false);
-
-      try {
-        const res = await fetch('/api/chat', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ message }),
+    <!-- Scripts -->
+    <script>
+      // Batch Filter
+      function filterBatches(category, btn) {
+        document.querySelectorAll(".batch-btn").forEach((b) => {
+          b.className =
+            "batch-btn glass text-slate-300 hover:text-white px-4 py-2 rounded-lg text-xs font-medium transition";
         });
-        const data = await res.json();
-        loadingBubble.textContent = data.reply || 'Reply load nahi ho paya. Please WhatsApp (+91 84331 05284) par contact karein!';
-      } catch (err) {
-        loadingBubble.textContent = 'Connection error. Live AI Vercel deploy ke baad /api/chat se chalega!';
+        btn.className =
+          "batch-btn bg-white text-obsidian px-4 py-2 rounded-lg text-xs font-semibold transition";
+
+        document.querySelectorAll(".batch-card").forEach((card) => {
+          card.style.display =
+            category === "all" || card.dataset.category === category
+              ? "flex"
+              : "none";
+        });
       }
-    });
-  </script>
-</body>
+
+      // WhatsApp Form
+      document
+        .getElementById("inquiryForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          const name = document.getElementById("studentName").value.trim();
+          const phone = document.getElementById("studentPhone").value.trim();
+          const batch = document.getElementById("studentBatch").value;
+          const msg = `Hello Sir, mera naam ${name} hai (${phone}). Mujhe Apex Science Academy (Demo) ke ${batch} ke demo class aur admission ke baare mein jaankari chahiye.`;
+          window.open(
+            `https://wa.me/919999999999?text=${encodeURIComponent(msg)}`,
+            "_blank",
+          );
+        });
+
+      // AI Chatbot Toggle & Fetch
+      function toggleChat() {
+        document.getElementById("chatWindow").classList.toggle("hidden");
+      }
+
+      const chatForm = document.getElementById("chatForm");
+      const chatInput = document.getElementById("chatInput");
+      const chatMessages = document.getElementById("chatMessages");
+
+      function appendMessage(text, isUser = false) {
+        const div = document.createElement("div");
+        div.className = isUser
+          ? "ml-auto bg-indigoGlow text-white rounded-2xl rounded-tr-none p-3 max-w-[85%] leading-relaxed"
+          : "bg-surface border border-white/10 rounded-2xl rounded-tl-none p-3 text-slate-200 max-w-[88%] whitespace-pre-line leading-relaxed";
+        div.textContent = text;
+        chatMessages.appendChild(div);
+        chatMessages.scrollTop = chatMessages.scrollHeight;
+        return div;
+      }
+
+      chatForm.addEventListener("submit", async function (e) {
+        e.preventDefault();
+        const message = chatInput.value.trim();
+        if (!message) return;
+
+        appendMessage(message, true);
+        chatInput.value = "";
+        const loadingBubble = appendMessage("Thinking...", false);
+
+        try {
+          const res = await fetch("/api/chat", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ message }),
+          });
+          const data = await res.json();
+          loadingBubble.textContent =
+            data.reply ||
+            "Reply load nahi ho paya. Please WhatsApp (+91 99999 99999) par contact karein!";
+        } catch (err) {
+          loadingBubble.textContent =
+            "Connection error. Live AI Vercel deploy ke baad /api/chat se chalega!";
+        }
+      });
+    </script>
+  </body>
 </html>
